@@ -71,3 +71,7 @@ Public pages are statically generated and revalidated every 60 s; the admin API 
 * Images uploaded in the editor but never saved are cleaned up on a best-effort basis (when the form is left); a hard browser crash can leave an unreferenced file in the bucket.
 * Draft images live in a *public* bucket under unguessable UUID names (not listed anywhere, but not secret).
 * The enrollment form is unchanged from the original: it shows a confirmation but does not send data anywhere yet.
+
+* ## Deployment
+
+Hosted on Vercel.
