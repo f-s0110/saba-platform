@@ -3,52 +3,46 @@ import type { AccreditationDoc, ErasmusDestination, GallerySlide, Pillar } from 
 /** Hero photo carousel (shown on the home page). */
 export const GALLERY_SLIDES: GallerySlide[] = [
     {
-        image: 'https://saba.edu.mk/wp-content/uploads/2023/05/saba-slider-1.jpg',
+        image: '/gallery/pocetna-saba.jpg',
         badge: 'Учиме низ пракса',
         quote: 'Моментот „Аха, сега знам!“ на секој час.',
         sub: 'Модерни училници и менторски пристап во Скопје, Штип и Битола'
     },
     {
-        image: 'https://saba.edu.mk/wp-content/uploads/2023/05/saba-slider-2.jpg',
+        image: '/gallery/casovi-saba.jpg',
         badge: 'ИТ и Дигитални вештини',
         quote: 'Програмирање, веб развој и реални технолошки проекти.',
         sub: 'Подготовка за најбараните професии на иднината'
     },
     {
-        image: 'https://saba.edu.mk/wp-content/uploads/2023/05/saba-slider-3.jpg',
+        image: '/gallery/realna-praksa.jpg',
         badge: 'Erasmus+ Пракса во Европа',
         quote: 'Меѓународно искуство во Германија, Шведска и Португалија.',
         sub: 'Стекни практични вештини во европски компании уште во средно'
     },
     {
-        image: 'https://saba.edu.mk/wp-content/uploads/2023/03/saba-nastava-1.jpg',
+        image: '/gallery/stranstvo-saba.jpg',
         badge: 'Индивидуален пристап',
-        quote: 'Мали паралелки до 15 ученици за максимална посветеност.',
-        sub: 'Секој ученик добива внимание, поддршка и насока'
+        quote: 'Секој ученик добива внимание, поддршка и насока.',
+        sub: ''
     },
     {
-        image: 'https://saba.edu.mk/wp-content/uploads/2023/03/saba-proekti-2.jpg',
+        image: '/gallery/praksa-saba.jpg',
         badge: 'Тимска работа и креативност',
         quote: 'Од идеја до презентација пред реални бизнис ментори.',
         sub: 'Развој на претприемачки дух, јавен настап и лидерство'
     },
     {
-        image: 'https://saba.edu.mk/wp-content/uploads/2023/03/saba-maturanti.jpg',
+        image: '/gallery/nagradi-saba.jpg',
         badge: 'Успешни генерации',
         quote: 'Акредитирана диплома признаена во Македонија и светот.',
         sub: 'Сигурен чекор кон врвни факултети и кариера'
     },
     {
-        image: 'https://saba.edu.mk/wp-content/uploads/2023/03/saba-aktivnosti.jpg',
+        image: '/gallery/ucenici-saba.jpg',
         badge: 'Училишен живот и настани',
         quote: 'Работилници, натпревари, хакатони и дружење.',
         sub: 'Средина во која учениците со задоволство доаѓаат секој ден'
-    },
-    {
-        image: 'https://saba.edu.mk/wp-content/uploads/2023/03/saba-praksa.jpg',
-        badge: 'Реална пракса во компании',
-        quote: 'Поврзување со водечки македонски и странски фирми.',
-        sub: 'Прво работно искуство уште пред завршување на средното образование'
     }
 ];
 
@@ -89,7 +83,7 @@ export const PILLARS: Pillar[] = [
   },
   {
     icon: 'users',
-    title: 'Мали групи до 15 ученици',
+    title: 'Индивидуален пристап',
     desc: 'Професорите го познаваат потенцијалот на секое дете, го поттикнуваат критичкото мислење и обезбедуваат постојана поддршка.'
   },
   {

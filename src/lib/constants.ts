@@ -2,6 +2,9 @@
 
 export const ADMIN_ROUTE = '/admindirektor';
 
+/** Google page with the school's reviews (opened from the rating badge in the hero). */
+export const GOOGLE_REVIEWS_URL = 'https://www.google.com/search?q=saba+uciliste+google+reviews#lrd=0x135415b819d8f39f:0xc0c35805392d6ac1,1,,,,';
+
 /* ----- Supabase / content cache ----- */
 export const STORAGE_BUCKET = 'school-media';
 export const CONTENT_CACHE_TAG = 'content';

@@ -16,7 +16,7 @@ export const SCHOOL_CAMPUSES: Campus[] = [
     address: 'ул. Браќа Миладиновци бр. 6',
     phone: '+389 78 367 789',
     landline: '032 / 333-222',
-    email: 'stip@saba.edu.mk',
+    email: 'infostip@saba.edu.mk',
     tracks: 'Информатика, Маркетинг, Право'
   },
   {
@@ -25,7 +25,7 @@ export const SCHOOL_CAMPUSES: Campus[] = [
     address: 'ул. Солунска 168 Б',
     phone: '+389 70 395 839',
     landline: '047 / 222-111',
-    email: 'bitola@saba.edu.mk',
+    email: 'infobt@saba.edu.mk',
     tracks: 'Информатика, Маркетинг, Право'
   }
 ];
